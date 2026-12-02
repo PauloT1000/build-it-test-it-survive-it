@@ -1,0 +1,4 @@
+CAPITAL_API_KEY=paste-your-key-here
+CAPITAL_IDENTIFIER=you@example.com
+CAPITAL_PASSWORD=the-custom-password-you-set-for-the-key
+CAPITAL_ACCOUNT_NAME=TrendBot
